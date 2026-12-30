@@ -34,7 +34,7 @@ I also build products through TheBoxAlt, my company. The aim is simple: tools th
 **Data systems:** Databricks · Azure · ETL workflows · Data cleaning
 **Visualization:** Plotly · Folium · Maps · Analytical reporting
 
----
+
 
 ## <img src="assets/4c5fd802-bd4d-45a2-ade3-82e2b7feec2d.png" width="40" /> Current interests
 
