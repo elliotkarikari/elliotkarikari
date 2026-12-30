@@ -6,7 +6,6 @@ My work focuses on turning complex real-world data into practical evidence for u
 
 I also build products through TheBoxAlt, my company. The aim is simple: tools that matter to everyday people.
 
----
 
 ## <img src="assets/paper-craft-design-globe-icon.jpg" width="40" /> What I build
 
