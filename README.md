@@ -4,6 +4,8 @@ I am a data scientist and spatial analyst working across geospatial analytics, p
 
 My work focuses on turning complex real-world data into practical evidence for understanding places, behavior, access, risk, and social impact.
 
+I also build products through TheBoxAlt, my company. The aim is simple: tools that matter to everyday people.
+
 ---
 
 ## <img src="assets/paper-craft-design-globe-icon.jpg" width="40" /> What I build
@@ -13,6 +15,14 @@ My work focuses on turning complex real-world data into practical evidence for u
 * Evaluation and scoring frameworks for education, climate, and social-impact projects
 * Decision-support tools that help people compare places, understand trade-offs, and make clearer choices
 * Applied research workflows using Python, GIS, statistics, and AI-assisted methods
+
+---
+
+## Building now at TheBoxAlt
+
+* **Land AI** — helps you understand Ghanaian land law and cases simply. Live at [landai.theboxalt.com](https://landai.theboxalt.com)
+* **MoveMD** — evidence-based help choosing where to live in Maryland, with 1,062 areas scored on measured data. Live at [movemd.theboxalt.com](https://movemd.theboxalt.com)
+* **Building digital twin** — in development. Low-cost sensors and one live spatial feed, so building operators can see energy, water, and money leaks.
 
 ---
 
@@ -33,4 +43,3 @@ Spatial decision-support systems · Public health analytics · Environmental exp
 ---
 
 > Pinned repositories highlight my original and portfolio-ready work. Other public repositories may include forks, learning projects, archived references, and technical practice.
-
